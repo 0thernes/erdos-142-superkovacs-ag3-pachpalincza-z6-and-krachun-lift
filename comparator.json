@@ -1,0 +1,81 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "forbidden_axioms": [
+    "sorryAx",
+    "Lean.ofReduceBool",
+    "Lean.trustCompiler"
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.36.0",
+  "targets": [
+    {
+      "spec": "CrownSweep.Challenge.Statement_MultTableTwoSieve",
+      "proof": "CrownSweep.Solution.solve_multTableTwoSieve"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_ErdosMultiplicationTableZeroDensity",
+      "proof": "CrownSweep.Solution.solve_erdosMultiplicationTableZeroDensity"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_SuperKovacsOmega",
+      "proof": "CrownSweep.Solution.solve_superKovacsOmega"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_SuperKovacsExplicitBeat",
+      "proof": "CrownSweep.Solution.solve_superKovacsExplicitBeat"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_SubfieldAG3ZeroDeletion",
+      "proof": "CrownSweep.Solution.solve_subfieldAG3ZeroDeletion"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_BaerConeAG3Bound",
+      "proof": "CrownSweep.Solution.solve_baerConeAG3Bound"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_AG3_F9_Subfield",
+      "proof": "CrownSweep.Solution.solve_ag3_f9_subfield"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_AG3_F25_Subfield",
+      "proof": "CrownSweep.Solution.solve_ag3_f25_subfield"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_AG3_F9_Baer",
+      "proof": "CrownSweep.Solution.solve_ag3_f9_baer"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_AG3_F25_Baer",
+      "proof": "CrownSweep.Solution.solve_ag3_f25_baer"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_EllenbergGijswijtF3",
+      "proof": "CrownSweep.Solution.solve_ellenbergGijswijtF3"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_AffineSubspace3APSupersat",
+      "proof": "CrownSweep.Solution.solve_affineSubspace3APSupersat"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_R6_Z6_BeatsPachPalinczaAllN",
+      "proof": "CrownSweep.Solution.solve_r6_z6_beatsPachPalinczaAllN"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_R6_Z6_Beats5709AllN",
+      "proof": "CrownSweep.Solution.solve_r6_z6_beats5709AllN"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_R6_Z6_CubeGe118",
+      "proof": "CrownSweep.Solution.solve_r6_z6_cubeGe118"
+    },
+    {
+      "spec": "CrownSweep.Challenge.Statement_SarkozyAllNBeatsKrachun07531",
+      "proof": "CrownSweep.Solution.solve_sarkozyAllNBeatsKrachun07531"
+    }
+  ]
+}

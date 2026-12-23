@@ -1,0 +1,32 @@
+schema_version: "1.0"
+title: "Zero-Mathlib Lean 4 Crown Sweep: Super-Kovacs omega(p^{3/2}) and Disjoint Baer Cones in AG(3, F_q), Two-Sided Pach-Palincza Sweep on (Z/6Z)^n, and All-Integer Composite Krachun-Naslund K_17 Furstenberg-Sarkozy Lift (> 0.7531)"
+author:
+  name: "Alexander Stephen Donahue"
+  orcid: "0009-0006-8168-9648"
+  affiliation: "Independent Researcher, Spokane, Washington, USA"
+repository: "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift"
+doi: null
+license_code: "Apache-2.0"
+license_docs: "CC-BY-4.0"
+toolchain: "leanprover/lean4:v4.36.0"
+mathlib: false
+auto_implicit: false
+warning_as_error: true
+zero_sorry: true
+zero_native_decide: true
+zero_custom_axioms: true
+permitted_axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+metrics:
+  lean_files: 12
+  lean_lines: 12618
+  lean_declarations: 593
+  audited_theorems: 47
+  palomar_targets: 16
+  nonvacuity_and_controls: 23
+  tamper_rejections: 7
+  python_zero_float_ast_audited: true
+peer_reviewed: false
+erdos_142_status: "OPEN_WORLDWIDE"

@@ -1,0 +1,29 @@
+{
+  "title": "Zero-Mathlib Lean 4 Crown Sweep: Super-Kovacs omega(p^{3/2}) and Disjoint Baer Cones in AG(3, F_q), Two-Sided Pach-Palincza Sweep on (Z/6Z)^n, and All-Integer Composite Krachun-Naslund K_17 Furstenberg-Sarkozy Lift (> 0.7531)",
+  "upload_type": "software",
+  "description": "Standalone zero-Mathlib Lean v4.36.0 formalization (12 files, 12,618 lines, 593 declarations, 47 axiom-audited declarations, 16 Palomar targets, 0 sorry, 0 native_decide, 0 custom axioms, leanchecker --fresh verified, AST zero-float Python oracle verified with 7/7 tamper rejections) and AMS-LaTeX monograph spanning four breakthroughs adjacent to Erdos Problem #142: (1) pure-Nat formalization of Erdos's (1955) Multiplication Table Theorem M(X,Y) = o(XY) plus explicit 2-sieve; (2) all-prime Super-Kovacs omega(p^{3/2}) lower bound on affine line-free subsets of AG(3, F_p) beating Kovacs (May 2026, arXiv:2605.23437)'s (1/8)p^{3/2} by an unbounded omega(1) factor plus explicit 1/7 > 1/8 beat for all primes p >= 9,000,000, alongside universal all-q^2 zero-deletion subfield and 2-disjoint-Baer-subplane cone theorems (q^6 - 2q^4 - 2q^3 + 2q + 1) with concrete F_9 (516, 520) and F_25 (13846, 14136) realizations; (3) complete two-sided sweep of Pach-Palincza (2022) on (Z/6Z)^n via self-contained F_3^n Ellenberg-Gijswijt and exact affine m-subspace 3-AP supersaturation (zero Fox-Lovasz, zero removal lemma), yielding |A|*2500^n <= 4*14271^n (5.7084^n < 5.709^n) for ALL n >= 1 AND pure-kernel CRT-certified lower bound r_6((Z/6Z)^3) >= 118 > 117; and (4) generalized squarefree-modulus CRT + Archimedean rank gluing uniting Naslund's composite (5,43)=215 17-point DAG K_17 with 9 Paley primes, 2^10=1024-th power 24-bit interval certificates, and constructive bracketing proving the ALL-INTEGER (for all N >= N_0) Furstenberg-Sarkozy lower bound N^7531 < |A|^10000 (> 0.7531 > Krachun's 10-prime limit 0.75279646 > Ruzsa's 3/4). Not peer reviewed. Erdos Problem #142 remains open worldwide.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, Washington, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "additive combinatorics",
+    "Erdos Problem 142",
+    "multiplication table",
+    "affine geometry",
+    "line-free sets",
+    "Baer subplanes",
+    "slice rank",
+    "Pach-Palincza",
+    "Furstenberg-Sarkozy",
+    "Krachun",
+    "Naslund",
+    "Lean 4",
+    "formal verification"
+  ],
+  "notes": "Not peer reviewed. Erdos Problem #142 remains open worldwide. AI assistance disclosed transparently in README.md and paper/main.tex."
+}

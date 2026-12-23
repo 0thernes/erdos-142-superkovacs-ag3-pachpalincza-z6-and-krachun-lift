@@ -1,0 +1,69 @@
+'CrownSweep.ErdosMultiplicationTable.multTableSize_two_sieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.ErdosMultiplicationTable.erdos_multiplication_table_zero_density' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.SuperKovacsAG3.super_kovacs_omega_p_three_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.SuperKovacsAG3.super_kovacs_explicit_beats_one_eighth' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.SubfieldAndBaerAG3.QuadExtData.subfield_ag3_zero_deletion' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.SubfieldAndBaerAG3.DisjointBaerCubic.baer_cone_ag3_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.SubfieldAndBaerAG3.ag3_f9_subfield_ge_516' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.SubfieldAndBaerAG3.ag3_f25_subfield_ge_13846' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.SubfieldAndBaerAG3.ag3_f9_baer_ge_520' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.SubfieldAndBaerAG3.ag3_f25_baer_ge_14136' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Fp3SliceRank.ellenberg_gijswijt_f3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Fp3SliceRank.M3_le_1722_div_625' depends on axioms: [propext, Quot.sound]
+'CrownSweep.PachPalinczaZ6Sweep.affine_subspace_3ap_supersat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.PachPalinczaZ6Sweep.universal_fiber_6ap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.PachPalinczaZ6Sweep.r6_z6_beats_pach_palincza_all_n' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.PachPalinczaZ6Sweep.r6_z6_beats_5709_all_n' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.PachPalinczaZ6Sweep.r6_z6_cube_ge_118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.SarkozyCompositeLift.composite_glued_set_square_diff_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.SarkozyCompositeLift.composite_next_scale_lt_card_7531' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.SarkozyCompositeLift.sarkozy_all_N_beats_krachun_07531' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.NonVacuityAndControls.isPrime_9000011' depends on axioms: [propext, Quot.sound]
+'CrownSweep.NonVacuityAndControls.super_kovacs_nonvacuous_at_9000011' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.NonVacuityAndControls.ag3_f3_cube_minus_one_line_free' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.NonVacuityAndControls.ag3_f3_full_not_line_free' does not depend on any axioms
+'CrownSweep.NonVacuityAndControls.ag3_f9_full_not_line_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.NonVacuityAndControls.f3_dim2_cap_4' depends on axioms: [propext, Quot.sound]
+'CrownSweep.NonVacuityAndControls.f3_dim1_full_not_3ap_free' does not depend on any axioms
+'CrownSweep.NonVacuityAndControls.z6_dim1_full_not_6ap_free' depends on axioms: [propext, Quot.sound]
+'CrownSweep.NonVacuityAndControls.z6_dim3_full_not_6ap_free' depends on axioms: [propext, Quot.sound]
+'CrownSweep.NonVacuityAndControls.sarkozy_witness_0_2_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.NonVacuityAndControls.sarkozy_negative_0_4' does not depend on any axioms
+'CrownSweep.Solution.solve_multTableTwoSieve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_erdosMultiplicationTableZeroDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'CrownSweep.Solution.solve_superKovacsOmega' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_superKovacsExplicitBeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_subfieldAG3ZeroDeletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_baerConeAG3Bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_ag3_f9_subfield' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_ag3_f25_subfield' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_ag3_f9_baer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_ag3_f25_baer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_ellenbergGijswijtF3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_affineSubspace3APSupersat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_r6_z6_beatsPachPalinczaAllN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_r6_z6_beats5709AllN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_r6_z6_cubeGe118' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CrownSweep.Solution.solve_sarkozyAllNBeatsKrachun07531' depends on axioms: [propext, Classical.choice, Quot.sound]

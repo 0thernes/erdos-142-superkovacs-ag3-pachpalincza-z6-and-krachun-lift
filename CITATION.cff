@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization or monograph, please cite it as below."
+title: "Zero-Mathlib Lean 4 Crown Sweep: Super-Kovacs omega(p^{3/2}) and Disjoint Baer Cones in AG(3, F_q), Two-Sided Pach-Palincza Sweep on (Z/6Z)^n, and All-Integer Composite Krachun-Naslund K_17 Furstenberg-Sarkozy Lift (> 0.7531)"
+type: software
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+    email: "0_0@0thernes.art"
+repository-code: "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift"
+url: "https://github.com/0thernes/erdos-142-superkovacs-ag3-pachpalincza-z6-and-krachun-lift"
+license: "Apache-2.0"
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - "additive combinatorics"
+  - "Erdos Problem 142"
+  - "multiplication table problem"
+  - "affine geometry"
+  - "line-free sets"
+  - "Baer subplanes"
+  - "slice rank"
+  - "arithmetic progressions"
+  - "Furstenberg-Sarkozy theorem"
+  - "Lean 4"
+  - "formal verification"

@@ -1,0 +1,19 @@
+name = "CrownSweep"
+version = "1.0.0"
+defaultTargets = ["CrownSweep", "Solution", "VerifyAxioms"]
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[lean_lib]]
+name = "CrownSweep"
+
+[[lean_lib]]
+name = "Solution"
+
+[[lean_lib]]
+name = "VerifyAxioms"
+
+[[lean_lib]]
+name = "Challenge"
